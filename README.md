@@ -1,16 +1,27 @@
-# social_media_app
+# 📱 Social Media App
 
-A new Flutter project.
+A Flutter-based social media application built with **Firebase Authentication** and **Cloud Firestore**.  
+Users can register, log in, create posts, view posts in real-time, and delete them with swipe-to-delete functionality.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+- 🔑 User Authentication (Sign Up / Login with Firebase Auth)  
+- 📝 Create and upload posts  
+- 👀 View all posts in real-time  
+- 🗑️ Swipe-to-delete posts  
+- 📂 Cloud Firestore integration  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Stack
+- **Flutter** (Dart)  
+- **Firebase Authentication**  
+- **Cloud Firestore**  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📦 Installation
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/aditya-12-end/my_social_media_app.git
